@@ -21,6 +21,16 @@
 | Ogólny design | Integracyjne | interakcje pomiędzy jednostkami kodu, ich API | deweloper, architekt | deweloper | wykrycie błędów pomiędzy modułami | whitebox |
 | Szczegółowy design | Jednostkowe | pojedyncze jednostki kodu w izolacji | deweloper | deweloper | bardzo szybkie wykrycie błędów w kodzie | whitebox |
 
+### Piramida testów
+
+| Typ | Ilość |
+|-----|-------|
+| Jednostkowe | 70% |
+| Integracyjne | 20% |
+| End-to-end | 10% |
+
+[Piramida testów Cohn-a](https://scr.sad.supinfo.com/articles/resources/175079/6621/0.jpg)
+
 ## Czym są testy end-to-end ?
 
 * testy systemowe
