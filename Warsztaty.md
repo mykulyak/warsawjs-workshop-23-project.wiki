@@ -12,7 +12,7 @@
 * rodzaje testów
 * piramida testowa
 
-### Rozdaje testów
+### Poziomy testów
 
 | Poziom wymagań | Rodzaj testów | Co testują | Kto definiuje | Kto wykonuje | Wartość dodana | Uwagi |
 |----------------|---------------|------------|---------------|--------------|----------------|-------|
@@ -23,9 +23,9 @@
 
 ## Czym są testy end-to-end ?
 
-* z punktu widzenia użytkownika
-* środowisko uruchomieniowe
-* testujemy system w całości
+* testy systemowe
+* testują działanie całego systemu z punktu widzenia klienta
+* uruchamiane na docelowych urządzeniach
 
 ## Jakie są cechy dobrych testów end-to-end
 
