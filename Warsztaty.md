@@ -1,0 +1,67 @@
+# Plan
+
+## Organizacyjne
+
+* przywitanie się
+* projekt testowy "Wirtualny Kantor"
+
+## Wprowadzenie do testowania
+
+* po co piszemy testy
+* dlaczego je nie piszemy (typowe wymówki)
+* rodzaje testów
+* piramida testowa
+
+## Czym są testy end-to-end ?
+
+* z punktu widzenia użytkownika
+* środowisko uruchomieniowe
+* testujemy system w całości
+
+## Jakie są cechy dobrych testów end-to-end
+
+* proste w napisaniu
+* przypadki testowe mogą być definiowane przez nie-progamistów
+* łatwe w utrzymywaniu
+
+## Dobre praktyki pisania testów end-to-end
+
+* page object
+* screenplay pattern
+
+* patrzmy z punktu widzenia użytkownika (skupiając się na funkcjonalnościach aplikacji a nie na implementacji)
+* testujmy przede wszystkim typowe scenariusze (większość przypadków brzegowych powinny być przetestowane na poziomie testów jednostkowych oraz integracyjnych)
+* skupiamy się na najbardziej krytycznych (lub najmniej stabilnych) funkcjonalnościach lub modułach
+* najpierw uruchamiamy testy jednostkowe, potem integracyjne, potem smoke tests, sanity checks, i na końcu najbardziej ryzykowne moduły
+* proces przygotowania środowiska testowego powinien być jakbardziej zautomatyzowany (serwisy w chmurze, obrazy, wirtualne maszyny itd.)
+* oddzielajmy logikę testów od definicji elementów interfejsu aplikacji (repozytoria obiektów)
+* tam gdzie jest potrzeba należy dodawać wait-y
+* podczas testowania skupiajmy się na najbardziej popularnych modelach urządzeń, konfiguracjach sieci itd.
+* automatyzujmy proces startu oraz zakończenia testów
+
+## Selenium
+
+* co to jest
+* wprowadzenie do TestCafe
+* wprowadzenie do Nightwatch
+
+## Inne interfejsy do sterowania przeglądarkami
+
+* chrome devtools protocol
+* wprowadzenie do Puppeteer
+* Cypress
+
+## Definiowanie przypadków testowych
+
+* programistycznie (przygotuj środowisko, wykonaj operację, zweryfikuj wynik)
+* akceptacyjne (Gherkin DSL - given, when, then przesuwamy fokus)
+
+## Integracja z TravisCI oraz Heroku
+
+## Inne
+
+* DSL
+* Fluent API
+* Data driven testing
+
+## Odnośniki
