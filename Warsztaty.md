@@ -12,6 +12,15 @@
 * rodzaje testów
 * piramida testowa
 
+### Rozdaje testów
+
+| Poziom wymagań | Rodzaj testów | Co testują | Kto definiuje | Kto wykonuje | Wartość dodana | Uwagi |
+|----------------|---------------|------------|---------------|--------------|----------------|-------|
+| Wymagania klientów | Akceptacyjne | całość systemu z punktu widzenia użytkownika | klient | klient | weryfikacja czy produkt spełnia wymagania klienta | blackbox |
+| Architektura, wymagania systemowe | Systemowe | kompletny system | klient, architekt | deweloper | wykrycie błędów funkcjonalnych, problemów wydajnościowych itd. | blackbox |
+| Ogólny design | Integracyjne | interakcje pomiędzy jednostkami kodu, ich API | deweloper, architekt | deweloper | wykrycie błędów pomiędzy modułami | whitebox |
+| Szczegółowy design | Jednostkowe | pojedyncze jednostki kodu w izolacji | deweloper | deweloper | bardzo szybkie wykrycie błędów w kodzie | whitebox |
+
 ## Czym są testy end-to-end ?
 
 * z punktu widzenia użytkownika
