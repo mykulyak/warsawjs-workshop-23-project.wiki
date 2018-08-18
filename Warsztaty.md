@@ -7,10 +7,23 @@
 
 ## Wprowadzenie do testowania
 
-* po co piszemy testy
+* dlaczego warto pisać testy
 * dlaczego je nie piszemy (typowe wymówki)
 * rodzaje testów
 * piramida testowa
+
+### Dlaczego warto pisać testy
+
+* Wykrycie i naprawienie błędów w oprogramowaniu jest tańsze na wcześniejszych etapach dewelopmentu i szybko rośnie z czasem.
+* Chronimy się przed regresjami (błędami powstającymi podczas modyfikacji kodu)
+* Gwarantujemy że program działa zgodnie z założeniami
+* Dobrze napisane testy dokumentują kod i system w całości
+
+### Dlaczego je nie piszemy (typowe wymówki)
+
+* nie mamy czasu
+* szef lub klient nie pozwala
+* nie wiemy od czego zacząć
 
 ### Poziomy testów
 
